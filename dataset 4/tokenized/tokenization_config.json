@@ -1,0 +1,7 @@
+{
+  "model_name": "FacebookAI/xlm-roberta-base",
+  "max_length_single": 160,
+  "max_length_paired": 288,
+  "vocab_size": 250002,
+  "num_samples": 3000
+}

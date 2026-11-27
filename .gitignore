@@ -1,0 +1,18 @@
+# Large models and checkpoints
+dataset 4/xlmr_tf_base/
+notebook 4/lmp_checkpoints_v3/
+
+# In case paths with different slashes or wildcards are needed
+**/xlmr_tf_base/
+**/lmp_checkpoints_v3/
+
+# Checkpoint weights and model files
+*.h5
+*.weights.h5
+
+# Python cache / OS files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
